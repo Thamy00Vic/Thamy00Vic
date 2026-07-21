@@ -26,6 +26,10 @@
 
 ## 🌟 Projetos em Destaque
 
+### 🦖 [dino-game-controller](https://github.com/Thamy00Vic/dino-game-controller)
+Controlador por gestos em tempo real para o jogo do Dinossauro do Chrome (`chrome://dino`) utilizando **Python, OpenCV, CVZone e PyAutoGUI**.
+💡 **Destaque:** Mapeamento anatômico de marcos da mão (Hand Landmarks via MediaPipe) para controle *hands-free* de alta precisão e baixa latência, superando ruídos de iluminação e ambiente sem necessidade de filtros de cor.
+
 ### 🤖 [Vision-Arduino-Control](https://github.com/Thamy00Vic/Vision-Arduino-Control)
 Integração ponta a ponta entre visão computacional e IoT para controle de hardware por gestos em tempo real utilizando **Python, OpenCV e MediaPipe** acoplado ao **Arduino** (C++).
 💡 **Destaque:** Sistema de baixa latência desenvolvido de forma autônoma em apenas dois dias para portfólio. Mapeia e extrai as coordenadas estruturais (landmarks) das articulações das mãos para chaveamento elétrico via protocolo de comunicação serial.
@@ -46,7 +50,6 @@ Ecosistema mobile de um banco digital focado em finanças sustentáveis constru�
 Classificador estatístico supervisionado baseado no teorema de **Naive Bayes** aplicado à análise preditiva físico-química de vinhos.
 💡 **Destaque:** Projeto prático em **Jupyter Notebook** focado em engenharia de atributos (feature engineering), cálculo de probabilidade condicional e avaliação rigorosa de métricas de modelos (Matriz de Confusão, F1-Score e Acurácia).
 
----
 ---
 
 ## 📬 Vamos nos conectar?
