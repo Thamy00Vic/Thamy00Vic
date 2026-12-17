@@ -1,64 +1,69 @@
-# 👋 Olá, eu sou Thamyres Victoria  
+# 👋 Olá, eu sou Thamyres Victoria
 
-💻 **Desenvolvedora Full Stack & Pesquisadora em Machine Learning** 🧠 Especializando e aplicando Inteligência Artificial em **Sustentabilidade, Automação (RPA) e Visão Computacional** 🌱 Obstinada por aprendizado contínuo, resolução de problemas complexos e impacto real através do código.
+🐍 **Desenvolvedora Python | Visão Computacional, Automação (RPA) & Inteligência Artificial**  
+🌟 **Embaixadora Estudantil Google Gemini** | Formada em Análise e Desenvolvimento de Sistemas (UNAMA)
+
+Foco em resolver problemas reais com código: construindo pipelines de visão computacional, automações de extração de dados, APIs leves e protótipos de integração entre software e hardware (IoT). Obstinada por aprendizado contínuo e por transformar ideias complexas em soluções práticas.
 
 ---
 
 ## 🔧 Tecnologias & Skills
 
-### 🧠 Machine Learning & Data Science
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
-
-### 💻 Desenvolvimento Full Stack & Ferramentas
+### 🧠 Visão Computacional, IA & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-F55247?style=for-the-badge&logo=laravel&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### ⚙️ Back-end, Automação & Hardware/IoT
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<sub>*Experiências anteriores também incluem JavaScript, PHP/Laravel e Flutter/Dart.*</sub>
 
 ---
 
 ## 🌟 Projetos em Destaque
 
+### 🚗 [lpr-estacionamento-autonomo](https://github.com/Thamy00Vic/lpr-estacionamento-autonomo)
+Sistema de reconhecimento automático de placas (LPR) para controle de entrada, saída e tempo de permanência em estacionamento.  
+💡 **Destaque:** Arquitetura leve pensada para rodar localmente sem GPU dedicada — combina **Python + OpenCV + Tesseract OCR** (com validação de padrão brasileiro/Mercosul) a uma API REST em **Node.js/Express**.
+
 ### 🦖 [dino-game-controller](https://github.com/Thamy00Vic/dino-game-controller)
-Controlador por gestos em tempo real para o jogo do Dinossauro do Chrome (`chrome://dino`) utilizando **Python, OpenCV, CVZone e PyAutoGUI**.
-💡 **Destaque:** Mapeamento anatômico de marcos da mão (Hand Landmarks via MediaPipe) para controle *hands-free* de alta precisão e baixa latência, superando ruídos de iluminação e ambiente sem necessidade de filtros de cor.
+Controlador por gestos em tempo real para o jogo do Dinossauro do Chrome (`chrome://dino`) utilizando **Python, OpenCV, CVZone e PyAutoGUI**.  
+💡 **Destaque:** Mapeamento anatômico de marcos da mão (*Hand Landmarks* via **MediaPipe**) para controle *hands-free* de baixa latência, superando ruídos de iluminação sem depender de filtros de cor. Projeto destaque no portal regional **TI Pará**.
 
 ### 🤖 [Vision-Arduino-Control](https://github.com/Thamy00Vic/Vision-Arduino-Control)
-Integração ponta a ponta entre visão computacional e IoT para controle de hardware por gestos em tempo real utilizando **Python, OpenCV e MediaPipe** acoplado ao **Arduino** (C++).
-💡 **Destaque:** Sistema de baixa latência desenvolvido de forma autônoma em apenas dois dias para portfólio. Mapeia e extrai as coordenadas estruturais (landmarks) das articulações das mãos para chaveamento elétrico via protocolo de comunicação serial.
+Integração ponta a ponta entre visão computacional e IoT para controle de hardware por gestos em tempo real usando **Python, OpenCV e MediaPipe** acoplados ao **Arduino (C++)**.  
+💡 **Destaque:** Desenvolvido em apenas dois dias para portfólio, mapeando coordenadas das articulações das mãos para chaveamento elétrico via comunicação serial.
 
-### 🌍 [LABSensing - Case Study](https://github.com/LABSensing/LabSesing-case-study) *(Pesquisa & Organização Acadêmica)*
-Contribuição no **LABSensing (Laboratório de Sensoriamento Remoto da UNAMA)** em pesquisas de Inteligência Artificial aplicada ao monitoramento ambiental e detecção de desmatamento no Estado do Pará.
-💡 **Destaque:** Foco em análise de dados históricos de sensores remotos e frequências de satélite (bandas B1, B2 e B3). Com base nos artigos e dados dessa rica experiência institucional, estou desenvolvendo uma reconstrução solo e independente para implementar arquiteturas modernas de Deep Learning e pipelines otimizados de dados.
+### 🌎 LABSensing — Case Study *(Pesquisa Acadêmica)*
+Contribuição no **LABSensing** (Laboratório de Sensoriamento Remoto da UNAMA) em pesquisas de IA aplicada ao monitoramento ambiental e detecção de desmatamento na Amazônia.  
+💡 **Destaque:** Análise de séries históricas de imagens de satélite (bandas B1, B2 e B3, 2000–2019) usando **Random Forest** e **CNNs** para classificação de uso do solo.
 
 ### 🏡 [laravel-projeto-albergue-verde](https://github.com/Thamy00Vic/laravel-projeto-albergue-verde) *(Green Code)*
-Aplicação de grande porte em **Laravel (PHP)** projetada para centralizar a busca por hospedagens e albergues sustentáveis em Belém com foco no fluxo turístico da **COP30**.
-💡 **Destaque:** Co-fundadora do projeto pela iniciativa **Green Code**, onde liderei a arquitetura técnica, modelagem do banco de dados e a implementação do motor inteligente de classificação e filtragem por preferências de usuário.
-
-### 💳 [GreenBank](https://github.com/Thamy00Vic/GreenBank) & [Greenbank-telas](https://github.com/Thamy00Vic/Greenbank-telas) *(Green Code)*
-Ecosistema mobile de um banco digital focado em finanças sustentáveis construído com **Flutter (Dart)**.
-💡 **Destaque:** Atuação na arquitetura técnica do app, com foco em Clean Architecture, consumo de APIs financeiras para cotações em tempo real e construção de uma interface (UI/UX) fluida e de alta fidelidade.
+Plataforma web em **Laravel (PHP)** e **Docker** para centralizar a busca por hospedagens sustentáveis em Belém, desenvolvida no contexto da COP30.  
+💡 **Destaque:** Co-fundadora da iniciativa **Green Code**, atuando na arquitetura técnica, modelagem de banco de dados e lógica de filtragem.
 
 ### 📊 [projeto-naive-bayes](https://github.com/Thamy00Vic/projeto-naive-bayes) *(Análise de Dados)*
-Classificador estatístico supervisionado baseado no teorema de **Naive Bayes** aplicado à análise preditiva físico-química de vinhos.
-💡 **Destaque:** Projeto prático em **Jupyter Notebook** focado em engenharia de atributos (feature engineering), cálculo de probabilidade condicional e avaliação rigorosa de métricas de modelos (Matriz de Confusão, F1-Score e Acurácia).
+Classificador estatístico supervisionado baseado em **Naive Bayes** aplicado à análise preditiva físico-química de vinhos.  
+💡 **Destaque:** Projeto em Jupyter Notebook focado em engenharia de atributos, probabilidade condicional e avaliação de métricas (Matriz de Confusão, F1-Score e Acurácia).
 
 ---
 
-## 📬 Vamos nos conectar?
+## 📫 Vamos nos conectar?
 
-Seja para conversar sobre Inteligência Artificial, desenvolvimento de software, oportunidades de colaboração ou projetos de impacto (especialmente voltados para sustentabilidade e COP30), sinta-se à vontade para entrar em contato!
+Seja para conversar sobre **Inteligência Artificial, Visão Computacional, Automação (RPA)**, oportunidades de colaboração ou projetos open-source, é só chamar!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thamyres-victoria-a1bb9723b)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thamyres25.victoria@gmail.com)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thamyres-victoria-neves-de-sousa-a1bb9723b)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL_AQUI)
 ---
 
 <p align="center">
